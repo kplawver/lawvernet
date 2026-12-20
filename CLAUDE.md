@@ -8,7 +8,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 npm run dev      # Start dev server at localhost:8080 with live reload
 npm run build    # Build static site to _site/
 npm run clean    # Remove _site/ directory
-npm run import   # Import WordPress XML export to Markdown
 ```
 
 ## Architecture

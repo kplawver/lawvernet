@@ -11,7 +11,6 @@
     "dev": "npx @11ty/eleventy --serve",
     "build": "npx @11ty/eleventy && node scripts/build-search.mjs",
     "clean": "rm -rf _site",
-    "import": "node scripts/import-wordpress.js",
     "cleanup": "node scripts/cleanup-posts.js",
     "new": "node scripts/new-post.js",
     "checkBlogroll": "node scripts/check-blogroll.js",
@@ -32,14 +31,9 @@
   "devDependencies": {
     "@11ty/eleventy": "^3.1.2",
     "@11ty/eleventy-navigation": "^1.0.5",
-    "@tailwindcss/typography": "^0.5.4",
-    "autoprefixer": "^10.4.23",
-    "eleventy-plugin-embed-everything": "^1.8.1",
+    "@sindresorhus/slugify": "^4.0.1",
+    "eleventy-plugin-embed-everything": "^1.21.1",
     "luxon": "^3.7.2",
-    "masto": "^7.10.1",
-    "pagefind": "^1.4.0",
-    "postcss": "^8.5.6",
-    "tailwindcss": "^4.1.18",
-    "wordpress-export-to-markdown": "^3.0.4"
+    "pagefind": "^1.4.0"
   }
 }

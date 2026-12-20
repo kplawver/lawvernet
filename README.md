@@ -21,7 +21,6 @@ The site will be available at `http://localhost:8080`. The server auto-reloads w
 | `npm run dev` | Start development server with live reload |
 | `npm run build` | Build the site for production (outputs to `_site/`) |
 | `npm run clean` | Delete the `_site/` build directory |
-| `npm run import` | Import posts from WordPress export XML |
 
 ## Creating New Posts
 
@@ -92,37 +91,6 @@ So do:
    ```markdown
    ![Description](/assets/images/filename.jpg)
    ```
-
-## Importing from WordPress
-
-1. Export your WordPress content:
-   - Go to WordPress Admin > Tools > Export
-   - Select "All content"
-   - Download the XML file
-
-2. Run the import:
-   ```bash
-   npm run import
-   ```
-
-3. Follow the prompts:
-   - Enter the path to your WordPress XML file
-   - Set output directory to `src/posts`
-   - Choose whether to download images
-
-4. Review imported posts:
-   - Check front matter formatting
-   - Verify images downloaded correctly
-   - Add `tags: [posts]` if missing from front matter
-
-### Post-Import Cleanup
-
-After importing, you may need to:
-
-- **Fix image paths**: Update paths to match `/assets/images/`
-- **Add tags**: Ensure each post has `tags: [posts]` for proper collection handling
-- **Review formatting**: Some HTML may not convert cleanly to Markdown
-- **Check dates**: Verify dates imported correctly
 
 ## Project Structure
 
